@@ -14,4 +14,4 @@ Notes de cours et devoirs en français pour le cours SPH4U de l'Ontario, chacun 
 - Les sources LaTeX sont dans `uniteN/` ; le gabarit est `mmebernatchez.cls` (XeLaTeX).
 - Compiler localement : `./build.sh` (ou `./build.sh unite2`). GitHub Actions recompile automatiquement à chaque modification.
 
-Séquence inspirée des ressources de M. Dicaire ; les leçons 3.1, 3.2, 3.8, 3.9 et 4.7 ont été ajoutées pour couvrir le curriculum de l'Ontario.
+Séquence inspirée des ressources de François Dicaire ; les leçons 3.1, 3.2, 3.8, 3.9 et 4.7 ont été ajoutées pour couvrir le curriculum de l'Ontario.
