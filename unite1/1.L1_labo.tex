@@ -1,0 +1,89 @@
+\documentclass{mmebernatchez}
+\lecon{1.L1}\titrelecon{Le pendule simple}\typedoc{Laboratoire}\creditlabo{François Dicaire}
+\begin{document}
+
+
+\rubrique{But}
+Établir la relation entre la période $T$ d'un pendule simple et sa longueur $\ell$ (angle de $20°$, masse de $100$ g).
+
+\rubrique{Variables}
+\textbf{Indépendante :} \blanc{0.3\linewidth}{la longueur $\ell$} \quad
+\textbf{Dépendante :} \blanc{0.3\linewidth}{la période $T$}\par
+\textbf{Contrôlées :} \blanc{0.7\linewidth}{la masse (100 g), l'angle (20°), le nombre de cycles (30)}
+
+\rubrique{Matériel}
+Support rigide et pince, ficelle, masse de $100$ g, mètre, rapporteur, chronomètre.
+
+\rubrique{Marche à suivre}
+\begin{enumerate}
+\item Attache le pendule au support : le centre de la masse doit être à $100{,}0$ cm sous le point d'attache.
+\item Écarte la masse d'environ $20°$ par rapport à la verticale, puis lâche-la (sans la pousser).
+\item Mesure le temps de $30$ cycles complets. Fais cette mesure $3$ fois et calcule la moyenne.
+\item Recommence les étapes 1 à 3 pour des longueurs de $80$, $60$, $40$ et $20$ cm.
+\item Calcule la période pour chaque longueur : $T=\dfrac{\text{temps pour 30 cycles}}{30}$.
+\end{enumerate}
+
+\rubrique{Observations}
+\begin{center}\small\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{|c|c|c|c|c|c|}\hline
+\rowcolor{papier}$\ell$ (cm) & Essai 1 (s) & Essai 2 (s) & Essai 3 (s) & Moyenne (s) & $T$ (s)\\
+\rowcolor{papier}$\pm0{,}1$ cm & \multicolumn{4}{c|}{temps pour 30 cycles, $\pm0{,}01$ s} & $\pm0{,}01$ s\\\hline
+$20{,}0$ & \cel{27,18} & \cel{26,27} & \cel{27,40} & \cel{26,95} & \cel{0,90}\\\hline
+$40{,}0$ & \cel{38,48} & \cel{38,68} & \cel{37,60} & \cel{38,25} & \cel{1,28}\\\hline
+$60{,}0$ & \cel{47,27} & \cel{47,17} & \cel{47,45} & \cel{47,30} & \cel{1,58}\\\hline
+$80{,}0$ & \cel{54,01} & \cel{53,92} & \cel{54,04} & \cel{53,99} & \cel{1,80}\\\hline
+$100{,}0$ & \cel{60,39} & \cel{61,00} & \cel{60,16} & \cel{60,52} & \cel{2,02}\\\hline
+\end{tabular}\end{center}
+
+\rubrique{Analyse}
+\begin{question}Trace le graphique de la période $T$ (axe des $y$) en fonction de la longueur $\ell$ (axe des $x$). Décris la forme de la courbe.
+\grillegraphe{width=0.62\linewidth,height=5.2cm,xmin=0,xmax=110,ymin=0,ymax=2.4,xtick={0,20,...,100},ytick={0,0.4,...,2.4},
+  xlabel={$\ell$ (cm)},ylabel={$T$ (s)}}{\addplot[reponse,thick,domain=0:105,samples=60]{0.2021*sqrt(x)};
+  \pointrep{(20,0.90)}\pointrep{(40,1.28)}\pointrep{(60,1.58)}\pointrep{(80,1.80)}\pointrep{(100,2.02)}}
+\rep{28pt}{Une courbe qui monte de moins en moins vite (forme d'une racine carrée) : $T$ n'est pas proportionnelle à $\ell$.}
+\end{question}
+
+\begin{question}Pour linéariser la relation, calcule $\sqrt{\ell}$ pour chaque longueur, puis trace $T$ en fonction de $\sqrt{\ell}$.
+\begin{center}\small\renewcommand{\arraystretch}{1.45}
+\begin{tabular}{|c|c|c|c|c|c|}\hline
+\rowcolor{papier}$\ell$ (cm) & $20{,}0$ & $40{,}0$ & $60{,}0$ & $80{,}0$ & $100{,}0$\\\hline
+$\sqrt{\ell}$ ($\sqrt{\text{cm}}$) & \cel{4,47} & \cel{6,32} & \cel{7,75} & \cel{8,94} & \cel{10,00}\\\hline
+\end{tabular}\end{center}
+\grillegraphe{width=0.62\linewidth,height=5.2cm,xmin=0,xmax=11,ymin=0,ymax=2.4,xtick={0,1,...,11},ytick={0,0.4,...,2.4},
+  xlabel={$\sqrt{\ell}$ ($\sqrt{\text{cm}}$)},ylabel={$T$ (s)}}{\addplot[reponse,thick,domain=0:10.5]{0.2021*x};
+  \pointrep{(4.47,0.90)}\pointrep{(6.32,1.28)}\pointrep{(7.75,1.58)}\pointrep{(8.94,1.80)}\pointrep{(10,2.02)}}
+\end{question}
+
+\begin{question}Détermine la pente de la droite et écris l'équation qui relie $T$ et $\ell$.
+\rep{45pt}{La droite passe par l'origine : $T\propto\sqrt{\ell}$. Pente $k=\dfrac{2{,}02-0}{10{,}00-0}\approx0{,}202$ s$/\sqrt{\text{cm}}$ \ ($=2{,}02$ s$/\sqrt{\text{m}}$).\par
+Donc $T=0{,}202\sqrt{\ell}$ \ ($\ell$ en cm), ou $T=2{,}02\sqrt{\ell}$ \ ($\ell$ en m).}
+\end{question}
+
+\begin{question}La théorie prévoit $T=2\pi\sqrt{\dfrac{\ell}{g}}$. Utilise ta pente (en s$/\sqrt{\text{m}}$) pour calculer $g$, puis le pourcentage d'erreur par rapport à $9{,}80$ m/s$^2$.
+\rep{60pt}{$k=\dfrac{2\pi}{\sqrt g}$ \ donc \ $g=\dfrac{4\pi^2}{k^2}=\dfrac{4\pi^2}{(2{,}02)^2}\approx9{,}67$ m/s$^2$\par
+\% d'erreur $=\dfrac{9{,}67-9{,}80}{9{,}80}\times100\,\%\approx-1{,}3\,\%$}
+\end{question}
+
+\begin{question}Nomme deux sources d'erreur et explique pourquoi on chronomètre 30 cycles plutôt qu'un seul.
+\rep{55pt}{Temps de réaction au départ et à l'arrêt du chronomètre ; mesure de la longueur jusqu'au centre de la masse ; angle pas exactement $20°$ ; frottement de l'air.\par
+Avec 30 cycles, l'erreur de réaction (environ $0{,}2$ s) est répartie sur 30 périodes : l'incertitude sur $T$ devient 30 fois plus petite.}
+\end{question}
+
+\rubrique{Grille d'évaluation}
+\begin{grille}
+Page titre, protocole et brouillon du tableau & /2\\\hline
+But et variables & /2\\\hline
+Tableau des observations (unités, incertitudes, moyennes, périodes) & /4\\\hline
+Graphique $T$ en fonction de $\ell$ & /3\\\hline
+Graphique linéarisé $T$ en fonction de $\sqrt{\ell}$ et pente & /4\\\hline
+Équation, calcul de $g$ et \% d'erreur & /3\\\hline
+Sources d'erreur et conclusion & /2\\\hline
+\textbf{Total} & \textbf{/20}\\\hline
+\end{grille}
+
+\ifenseignant
+\begin{noteprof}
+Les données en rouge sont les données réelles de M. Dicaire (rapport modèle). Pour un graphique propre, rappeler aux élèves de ne pas « forcer » la droite : elle passe naturellement près de l'origine. Variante rapide : faire changer la masse ($50$ g, $200$ g) à longueur fixe pour montrer que $T$ ne dépend pas de la masse.
+\end{noteprof}
+\fi
+\end{document}

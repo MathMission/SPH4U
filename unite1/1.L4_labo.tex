@@ -1,0 +1,93 @@
+\documentclass{mmebernatchez}
+\lecon{1.L4}\titrelecon{La force de frottement}\typedoc{Laboratoire}\creditlabo{François Dicaire}
+\begin{document}
+
+\rubrique{But}
+\textbf{Partie A :} déterminer le coefficient de frottement cinétique entre un bloc et une surface.\par
+\textbf{Partie B :} comparer la force de frottement sur une surface horizontale et sur un plan incliné.
+
+\rubrique{Matériel}
+Balance, capteur (sonde) de force, bloc de bois avec crochet, masses de $100$ g, surface inclinable, rapporteur.
+
+\begin{securite}
+Fixe bien la surface inclinée. Garde les masses dans le bloc ou sur la table, jamais au bord.
+\end{securite}
+
+\partie{A}{Coefficient de frottement cinétique}
+\begin{enumerate}
+\item Mesure la masse du bloc vide. Place la surface à l'horizontale.
+\item Tiens la sonde à l'horizontale et tire le bloc à \textbf{vitesse constante} et note la force appliquée.
+\item Recommence en ajoutant $100$ g, $200$ g, $300$ g, $400$ g et $500$ g au bloc. Note chaque fois la masse totale.
+\end{enumerate}
+\begin{center}\small\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{|c|c|c|}\hline
+\rowcolor{papier}Masse totale (kg) & Poids $F_g=mg$ (N) & Force appliquée (N)\\\hline
+\cel{0,250} & \cel{2,45} & \cel{0,74}\\\hline
+\cel{0,350} & \cel{3,43} & \cel{1,02}\\\hline
+\cel{0,450} & \cel{4,41} & \cel{1,33}\\\hline
+\cel{0,550} & \cel{5,39} & \cel{1,61}\\\hline
+\cel{0,650} & \cel{6,37} & \cel{1,92}\\\hline
+\cel{0,750} & \cel{7,35} & \cel{2,20}\\\hline
+\end{tabular}\end{center}
+
+\begin{question}Trace le graphique de la force appliquée (axe des $y$) en fonction du poids (axe des $x$), puis trouve la pente.
+\grillegraphe{width=0.62\linewidth,height=5cm,xmin=0,xmax=8,ymin=0,ymax=2.5,xtick={0,1,...,8},ytick={0,0.5,...,2.5},
+  xlabel={$F_g$ (N)},ylabel={$F_{app}$ (N)}}{\addplot[reponse,thick,domain=0:7.8]{0.30*x};
+  \pointrep{(2.45,0.74)}\pointrep{(3.43,1.02)}\pointrep{(4.41,1.33)}\pointrep{(5.39,1.61)}\pointrep{(6.37,1.92)}\pointrep{(7.35,2.20)}}
+\rep{30pt}{Pente $=\dfrac{2{,}20-0{,}74}{7{,}35-2{,}45}\approx0{,}30$ (sans unité)}
+\end{question}
+
+\begin{question}Fais le schéma des forces du bloc tiré à vitesse constante. Explique pourquoi la pente de la droite est le coefficient de frottement cinétique $\mu_c$.
+\rep{75pt}{Forces : $\vv F_g$ [bas], $\vv F_N$ [haut], $\vv F_{app}$ [avant], $\vv F_f$ [arrière].\par
+Vitesse constante, donc $\vv F_{nette}=0$ : \ $F_N=F_g$ \ et \ $F_{app}=F_f=\mu_c F_N=\mu_c F_g$.\par
+$F_{app}$ est donc proportionnelle à $F_g$, et la constante de proportionnalité (la pente) est $\mu_c\approx0{,}30$.}
+\end{question}
+
+\partie{B}{Frottement sur un plan incliné}
+Utilise le bloc avec $400$ g seulement (masse totale : \blanc{2cm}{$0{,}650$ kg}).
+\begin{enumerate}
+\item Incline la surface au plus grand angle possible sans que le bloc glisse seul. Mesure l'angle : $\theta=$ \blanc{2cm}{$15°$}
+\item Mesure la force (parallèle au plan) pour faire glisser le bloc \textbf{vers le bas} à vitesse constante : \blanc{2cm}{$0{,}21$ N}
+\item Mesure la force pour faire glisser le bloc \textbf{vers le haut} à vitesse constante : \blanc{2cm}{$3{,}49$ N}
+\end{enumerate}
+
+\begin{question}Fais le schéma des forces quand on tire le bloc vers le bas, puis calcule la force de frottement (utilise seulement les forces parallèles au plan).
+\rep{80pt}{Parallèle au plan, vers le bas : $F_{app}$ et $F_g\sin\theta$ ; vers le haut : $F_f$.\par
+$F_g\sin\theta=6{,}37\sin15°\approx1{,}65$ N\par
+Vitesse constante : $F_f=F_{app}+F_g\sin\theta=0{,}21+1{,}65\approx1{,}86$ N}
+\end{question}
+
+\begin{question}Fais le schéma des forces quand on tire le bloc vers le haut, puis calcule la force de frottement.
+\rep{70pt}{Vers le haut : $F_{app}$ ; vers le bas : $F_g\sin\theta$ et $F_f$.\par
+$F_f=F_{app}-F_g\sin\theta=3{,}49-1{,}65\approx1{,}84$ N}
+\end{question}
+
+\begin{question}Compare les forces de frottement : plan horizontal (même masse, partie A), incliné vers le bas, incliné vers le haut. Tes résultats concordent-ils avec la théorie ? Pourquoi ?
+\rep{90pt}{Horizontal ($0{,}650$ kg) : $F_f=1{,}92$ N. \ Incliné : $1{,}86$ N (bas) et $1{,}84$ N (haut).\par
+Sur le plan, le frottement est presque le même vers le haut et vers le bas : $F_f=\mu_cF_N$ ne dépend pas du sens du mouvement.\par
+Il est un peu plus faible que sur l'horizontale, car la force normale diminue : $F_N=F_g\cos\theta=6{,}37\cos15°\approx6{,}15$ N, donc $F_f=0{,}30\times6{,}15\approx1{,}85$ N. Les résultats concordent avec la théorie.}
+\end{question}
+
+\rubrique{Grille d'évaluation}
+\begin{grille}
+Page titre, protocole et brouillon du tableau & /2\\\hline
+Partie A : but & /1\\\hline
+Partie A : tableau & /4\\\hline
+Partie A : graphique & /4\\\hline
+Partie A : schéma des forces & /2\\\hline
+Partie A : interprétation (pente $=\mu_c$) & /4\\\hline
+Partie B : but & /1\\\hline
+Partie B : tableau & /2\\\hline
+$F_f$ avec schéma des forces (vers le bas) & /4\\\hline
+$F_f$ avec schéma des forces (vers le haut) & /4\\\hline
+Comparaison des $F_f$ sur le plan & /4\\\hline
+Comparaison des $F_f$ sur le plan et à l'horizontale & /4\\\hline
+\textbf{Total} & \textbf{/36}\\\hline
+\end{grille}
+
+\ifenseignant
+\begin{noteprof}
+Grille reprise de M. Dicaire. Les données en rouge sont des valeurs types ($m_{bloc}=0{,}250$ kg, $\mu_c\approx0{,}30$, $\theta=15°$). Bien insister sur la \emph{vitesse constante} : la lecture de la sonde au démarrage donne le frottement statique, plus grand.
+\end{noteprof}
+\fi
+\end{document}

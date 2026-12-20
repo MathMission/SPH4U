@@ -8,7 +8,7 @@ for U in $units; do
   for f in $U/*.tex; do
     b=$(basename $f .tex)          # ex. 1.1_notes
     num=${b%%_*}; kind=${b#*_}
-    case $kind in notes) T="Notes_de_cours";; devoir) T="Devoir";; revision) T="Revision";; *) continue;; esac
+    case $kind in notes) T="Notes_de_cours";; devoir) T="Devoir";; revision) T="Revision";; labo) T="Laboratoire";; *) continue;; esac
     for v in eleve enseignante; do
       job="SPH4U_${num}_${T}_${v}"
       if [ $v = enseignante ]; then src="\def\ENSEIGNANT{}\input{$f}"; else src="\input{$f}"; fi

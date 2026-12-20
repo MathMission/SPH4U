@@ -1,0 +1,61 @@
+\documentclass{mmebernatchez}
+\lecon{4.L2}\titrelecon{Diffraction par une fente simple}\typedoc{Laboratoire}\creditlabo{François Dicaire}
+\begin{document}
+
+\rubrique{Défi}
+\textbf{Crée ton propre protocole} pour mesurer la largeur $w$ d'une fente simple, effectue l'expérience, puis remets ton protocole et ton rapport à la fin de la période.\par
+Donnée : la longueur d'onde du laser hélium-néon est $\lambda=6{,}328\times10^{-7}$ m.
+
+\begin{securite}
+La lumière laser peut causer des dommages temporaires à la rétine. \textbf{Ne regarde jamais} le faisceau ni sa réflexion sur une surface brillante. Garde le faisceau sous le niveau des yeux.
+\end{securite}
+
+\rubrique{Matériel}
+Laser hélium-néon, plaque à fente simple, écran blanc, ruban à mesurer, règle.
+
+\rubrique{Pistes de réflexion}
+\begin{question}Quelle équation relie la position des franges sombres à la largeur de la fente ? Quelles grandeurs dois-tu mesurer ?
+\rep{55pt}{Franges sombres : $w\sin\theta_n=n\lambda$. Pour de petits angles, $\sin\theta\approx\dfrac{y_n}{L}$, donc $w=\dfrac{n\lambda L}{y_n}$, où $y_n$ est la distance du centre de la frange centrale à la $n$\textsuperscript{e} frange sombre.\par
+On mesure $L$ et $y_n$ (ou la largeur du maximum central, $W=2y_1$).}
+\end{question}
+
+\begin{question}Comment peux-tu rendre ta mesure plus précise ?
+\rep{45pt}{Éloigner l'écran ($L$ grand), mesurer la largeur totale du maximum central (de sombre à sombre) puis la diviser par 2, refaire la mesure pour plusieurs distances $L$ et faire la moyenne.}
+\end{question}
+
+\rubrique{Mon protocole}
+\rep{120pt}{1. Placer l'écran à $L=3{,}00$ m de la fente. \ 2. Éclairer la fente simple avec le laser. \ 3. Mesurer la largeur $W$ du maximum central, du milieu d'une frange sombre de premier ordre à l'autre. \ 4. Calculer $y_1=W/2$, puis $w=\dfrac{\lambda L}{y_1}$. \ 5. Recommencer pour $L=2{,}00$ m et $L=4{,}00$ m, puis faire la moyenne.}
+
+\rubrique{Observations et calculs}
+\begin{center}\small\renewcommand{\arraystretch}{1.55}
+\begin{tabular}{|c|c|c|c|}\hline
+\rowcolor{papier}$L$ (m) & $W$, largeur du maximum central (cm) & $y_1=W/2$ (m) & $w=\lambda L/y_1$ (m)\\\hline
+\cel{2,00} & \cel{2,5} & \cel{$1{,}25\times10^{-2}$} & \cel{$1{,}01\times10^{-4}$}\\\hline
+\cel{3,00} & \cel{3,8} & \cel{$1{,}90\times10^{-2}$} & \cel{$9{,}99\times10^{-5}$}\\\hline
+\cel{4,00} & \cel{5,1} & \cel{$2{,}55\times10^{-2}$} & \cel{$9{,}93\times10^{-5}$}\\\hline
+\end{tabular}\end{center}
+
+\begin{question}Quelle est la largeur moyenne de la fente ? Compare-la, si possible, à la valeur indiquée sur la plaque.
+\rep{40pt}{$w_{moy}\approx\dfrac{1{,}01+0{,}999+0{,}993}{3}\times10^{-4}\approx1{,}00\times10^{-4}$ m $=0{,}100$ mm. Plaque : $0{,}10$ mm, donc un écart d'environ $0\,\%$.}
+\end{question}
+
+\begin{question}Que deviendrait le maximum central si la fente était deux fois plus étroite ?
+\rep{35pt}{$y_1=\dfrac{\lambda L}{w}$ : si $w$ est divisée par 2, le maximum central devient deux fois plus large.}
+\end{question}
+
+\rubrique{Grille d'évaluation}
+\begin{grille}
+Protocole clair, sécuritaire et reproductible & /6\\\hline
+Choix et justification de l'équation & /3\\\hline
+Tableau des observations (unités, incertitudes) & /3\\\hline
+Calculs de $w$ et moyenne & /4\\\hline
+Analyse (précision, sources d'erreur) et conclusion & /4\\\hline
+\textbf{Total} & \textbf{/20}\\\hline
+\end{grille}
+
+\ifenseignant
+\begin{noteprof}
+Labo ouvert de M. Dicaire : les élèves conçoivent eux-mêmes le protocole. Le protocole et les données en rouge sont un exemple de réponse attendue (fente de $0{,}10$ mm). On peut distribuer seulement la première page (défi, sécurité, matériel) si on veut garder la conception entièrement ouverte.
+\end{noteprof}
+\fi
+\end{document}

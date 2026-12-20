@@ -1,0 +1,97 @@
+\documentclass{mmebernatchez}
+\lecon{2.L1}\titrelecon{Conservation de la quantité de mouvement en 2D}\typedoc{Laboratoire}\creditlabo{François Dicaire}
+\begin{document}
+
+\rubrique{But}
+Vérifier le principe de conservation de la quantité de mouvement lors d'une collision en deux dimensions.
+
+\rubrique{Matériel}
+Plan parabolique avec support de collision, deux billes de masses différentes (bille A en acier, bille B en verre), balance, mètre, papier carbone et grande feuille de papier, fil à plomb.
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,>=latex]
+\draw[encre!60,thick] (-0.6,0) rectangle (0.6,-0.9); \node[font=\small,encre!70] at (0,-0.45) {plan};
+\fill[encre!70] (0,0.25) circle (0.17); \node[font=\small,left] at (-0.2,0.25) {A};
+\filldraw[draw=encre,fill=white] (0.3,0.55) circle (0.13); \node[font=\small,right] at (0.42,0.55) {B};
+\draw[->,sarcelle,thick] (0,0)--(0,3) node[above] {$y$};
+\draw[->,sarcelle,thick] (-2.2,0)--(2.4,0) node[right] {$x$};
+\draw[dashed,encre!50] (0,0.25)--(-0.55,1.95); \fill[encre!70] (-0.55,1.95) circle (0.06) node[left,font=\small] {A après};
+\draw[dashed,encre!50] (0.3,0.55)--(1.6,2.7); \fill[encre] (1.6,2.7) circle (0.06) node[right,font=\small] {B après};
+\fill[encre!70] (0,2.4) circle (0.06) node[right,font=\small] {A seule};
+\node[font=\small\itshape,encre!70] at (0,-1.3) {vue de dessus};
+\end{tikzpicture}
+\end{center}
+
+\rubrique{Marche à suivre}
+\begin{enumerate}
+\item Mesure la masse de chaque bille.
+\item Fixe le plan le plus haut possible et mesure la hauteur $h$ du point de collision au-dessus du sol. Marque, avec le fil à plomb, l'origine sur le papier (sous le point de collision). L'axe des $y$ suit la direction de la bille A.
+\item Sans la bille B, fais rouler la bille A du haut du plan. Note sa position au sol ($y_A$). Fais-le 5 fois.
+\item Place la bille B sur le support, légèrement décalée pour que la collision se fasse avec un angle.
+\item Fais rouler la bille A du même point. Note les positions des deux billes au sol ($x'_A$, $y'_A$, $x'_B$, $y'_B$). Fais-le 5 fois.
+\end{enumerate}
+
+\rubrique{Observations}
+$m_A=$ \blanc{2cm}{$28{,}0$ g} \quad $m_B=$ \blanc{2cm}{$9{,}0$ g} \quad $h=$ \blanc{2cm}{$90{,}0$ cm} \quad $v_{1y}=0$ \quad $a_y=9{,}80$ m/s$^2$
+\begin{center}\small\renewcommand{\arraystretch}{1.45}
+\begin{tabular}{|c|c|c|c|c|c|c|}\hline
+\rowcolor{papier}(cm) $\pm0{,}1$ cm & Essai 1 & Essai 2 & Essai 3 & Essai 4 & Essai 5 & Moyenne\\\hline
+$y_A$ (avant) & \cel{44,8} & \cel{45,3} & \cel{44,9} & \cel{45,1} & \cel{44,9} & \cel{45,0}\\\hline
+$y'_A$ (après) & \cel{27,4} & \cel{26,8} & \cel{27,2} & \cel{27,0} & \cel{27,1} & \cel{27,1}\\\hline
+$x'_A$ (après) & \cel{$-$7,1} & \cel{$-$6,8} & \cel{$-$6,9} & \cel{$-$7,0} & \cel{$-$6,7} & \cel{$-$6,9}\\\hline
+$y'_B$ (après) & \cel{55,2} & \cel{56,1} & \cel{55,8} & \cel{55,6} & \cel{55,8} & \cel{55,7}\\\hline
+$x'_B$ (après) & \cel{21,6} & \cel{21,1} & \cel{21,5} & \cel{21,3} & \cel{21,5} & \cel{21,4}\\\hline
+\end{tabular}\end{center}
+\textit{Avant la collision, la bille B est immobile : $x_B=y_B=0$, et la bille A va selon $y$ : $x_A=0$.}
+
+\rubrique{Analyse}
+\begin{question}Calcule le temps de chute des billes (il est le même pour les deux).
+\rep{40pt}{$h=\tfrac12 a_y(\Delta t)^2$ : \ $\Delta t=\sqrt{\dfrac{2(0{,}900)}{9{,}80}}\approx0{,}429$ s}
+\end{question}
+
+\begin{question}Calcule les composantes des vitesses horizontales, puis des quantités de mouvement, avant et après la collision. Complète le tableau ($v=\Delta d/\Delta t$, \ $p=mv$).
+\begin{center}\small\renewcommand{\arraystretch}{1.55}
+\begin{tabular}{|c|c|c|c|c|}\hline
+\rowcolor{papier} & $v_x$ (cm/s) & $p_x$ (g·cm/s) & $v_y$ (cm/s) & $p_y$ (g·cm/s)\\\hline
+A avant & $0$ & $0$ & \cel{105,0} & \cel{2940}\\\hline
+B avant & $0$ & $0$ & $0$ & $0$\\\hline
+A après & \cel{$-$16,1} & \cel{$-$451} & \cel{63,2} & \cel{1770}\\\hline
+B après & \cel{49,9} & \cel{449} & \cel{130,0} & \cel{1170}\\\hline
+\rowcolor{papier}Total avant & & \cel{0} & & \cel{2940}\\\hline
+\rowcolor{papier}Total après & & \cel{$-$2} & & \cel{2940}\\\hline
+\end{tabular}\end{center}
+\end{question}
+
+\begin{question}Y a-t-il conservation de la quantité de mouvement selon l'axe des $x$ ? selon l'axe des $y$ ? Calcule l'écart en pourcentage pour l'axe des $y$.
+\rep{70pt}{Axe des $x$ : avant $0$ ; après $-451+449\approx-2$ g·cm/s, pratiquement $0$ (moins de $1\,\%$ de $p_A$) : conservation.\par
+Axe des $y$ : avant $2940$ g·cm/s ; après $1770+1170=2940$ g·cm/s : écart $\approx0\,\%$ : conservation.\par
+La quantité de mouvement totale est conservée dans chaque direction, donc en tant que vecteur.}
+\end{question}
+
+\begin{question}Calcule l'énergie cinétique totale avant et après la collision. La collision est-elle élastique ?
+\rep{70pt}{Avant : $\tfrac12(0{,}0280)(1{,}050)^2\approx1{,}54\times10^{-2}$ J\par
+Après : $\tfrac12(0{,}0280)(0{,}161^2+0{,}632^2)+\tfrac12(0{,}0090)(0{,}499^2+1{,}300^2)\approx0{,}60\times10^{-2}+0{,}87\times10^{-2}=1{,}47\times10^{-2}$ J\par
+Environ $5\,\%$ de l'énergie cinétique est perdue : la collision est presque élastique, mais pas parfaitement (son, déformation, frottement).}
+\end{question}
+
+\begin{question}Nomme deux sources d'erreur.
+\rep{40pt}{Repérage des points d'impact sur le papier carbone ; position de l'origine (fil à plomb) ; la bille B tombe d'un support un peu plus haut ou plus bas que A ; rotation des billes.}
+\end{question}
+
+\rubrique{Grille d'évaluation}
+\begin{grille}
+Page titre, protocole et brouillon du tableau & /2\\\hline
+But et schéma & /2\\\hline
+Tableaux des déplacements et moyennes & /4\\\hline
+Temps de chute et vitesses & /4\\\hline
+Quantités de mouvement (tableau) & /4\\\hline
+Conclusion selon $x$ et selon $y$, sources d'erreur & /4\\\hline
+\textbf{Total} & \textbf{/20}\\\hline
+\end{grille}
+
+\ifenseignant
+\begin{noteprof}
+Les données en rouge sont des valeurs types cohérentes ($h=90{,}0$ cm). M. Dicaire travaillait en cm, g et cm·s$^{-1}$·g : c'est pratique ici, car on n'a besoin que de comparer des totaux. La question 4 sur l'énergie est un ajout qui fait le lien avec la leçon 2.8.
+\end{noteprof}
+\fi
+\end{document}

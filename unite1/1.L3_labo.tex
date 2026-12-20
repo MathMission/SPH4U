@@ -1,0 +1,91 @@
+\documentclass{mmebernatchez}
+\lecon{1.L3}\titrelecon{Les projectiles}\typedoc{Laboratoire}\creditlabo{François Dicaire}
+\begin{document}
+
+\rubrique{But}
+Vérifier que les mouvements horizontal et vertical d'un projectile sont indépendants, et déterminer la vitesse horizontale d'une bille à la sortie d'un plan parabolique.
+
+\rubrique{Matériel}
+Deux billes de même volume mais de masses différentes (bille A en métal, bille B en verre), plan parabolique, étau, mètre, chronomètre, papier carbone et papier blanc, fil à plomb.
+
+\begin{securite}
+Récupère les billes tout de suite : une bille sur le plancher peut faire tomber quelqu'un.
+\end{securite}
+
+\rubrique{Activité 1 — Chute verticale ($v_{1x}=0$, $v_{1y}=0$)}
+\begin{enumerate}
+\item Fixe le plan parabolique le plus haut possible. Mesure la hauteur $h_1$ entre la base du plan et le sol.
+\item Laisse tomber la bille A à partir de la même hauteur que la base du plan et mesure son temps de chute. Fais-le 5 fois.
+\item Recommence avec la bille B.
+\end{enumerate}
+\begin{center}\small\renewcommand{\arraystretch}{1.45}
+\begin{tabular}{|c|c|c|c|c|c|c|}\hline
+\rowcolor{papier} & Essai 1 & Essai 2 & Essai 3 & Essai 4 & Essai 5 & Moyenne\\\hline
+Bille A : $\Delta t$ (s) & \cel{0,47} & \cel{0,43} & \cel{0,46} & \cel{0,44} & \cel{0,45} & \cel{0,45}\\\hline
+Bille B : $\Delta t$ (s) & \cel{0,44} & \cel{0,47} & \cel{0,45} & \cel{0,46} & \cel{0,43} & \cel{0,45}\\\hline
+\end{tabular}\par\vspace{4pt}
+$h_1=$ \blanc{2.5cm}{$1{,}00$ m}
+\end{center}
+
+\begin{question}Compare les temps de chute des deux billes. Est-ce conforme à la théorie ?
+\rep{35pt}{Les temps moyens sont égaux ($0{,}45$ s) : l'accélération de chute ne dépend pas de la masse, comme le prévoit la théorie.}
+\end{question}
+\begin{question}Calcule le temps de chute théorique pour la hauteur $h_1$, puis compare-le au temps mesuré pour la bille A.
+\rep{50pt}{$h_1=\tfrac12 g(\Delta t)^2$ : \ $\Delta t=\sqrt{\dfrac{2(1{,}00)}{9{,}80}}\approx0{,}452$ s. \ Mesuré : $0{,}45$ s, donc un écart inférieur à $1\,\%$ (le temps de réaction limite la précision du chronomètre).}
+\end{question}
+
+\rubrique{Activité 2 — Lancer horizontal ($v_{1x}\neq0$, $v_{1y}=0$), bille A}
+\begin{enumerate}
+\item Garde le plan à la même hauteur. Place le papier blanc puis le papier carbone là où la bille touche le sol. Marque, avec le fil à plomb, le point du sol situé sous la sortie du plan.
+\item Lâche la bille A à mi-hauteur du plan (point 1) et mesure sa portée $\Delta d_x$. Fais-le 5 fois.
+\item Recommence en lâchant la bille du haut du plan (point 2).
+\end{enumerate}
+\begin{center}\small\renewcommand{\arraystretch}{1.45}
+\begin{tabular}{|c|c|c|c|c|c|c|}\hline
+\rowcolor{papier}$\Delta d_x$ (m) & Essai 1 & Essai 2 & Essai 3 & Essai 4 & Essai 5 & Moyenne\\\hline
+Point 1 (mi-hauteur) & \cel{0,418} & \cel{0,423} & \cel{0,416} & \cel{0,421} & \cel{0,422} & \cel{0,420}\\\hline
+Point 2 (haut) & \cel{0,612} & \cel{0,605} & \cel{0,609} & \cel{0,614} & \cel{0,610} & \cel{0,610}\\\hline
+\end{tabular}\end{center}
+
+\begin{question}Calcule la vitesse horizontale de la bille pour chaque point de départ. Utilise le temps de chute \emph{calculé} (et non chronométré).
+\rep{45pt}{Point 1 : $v_x=\dfrac{0{,}420}{0{,}452}\approx0{,}93$ m/s \qquad Point 2 : $v_x=\dfrac{0{,}610}{0{,}452}\approx1{,}35$ m/s}
+\end{question}
+\begin{question}Compare les deux mouvements. Qu'est-ce qui change, et qu'est-ce qui reste pareil ?
+\rep{45pt}{Le temps de chute est le même (même hauteur) ; seule la vitesse horizontale change. Partie de plus haut, la bille sort plus vite et va donc plus loin : la portée est proportionnelle à $v_x$.}
+\end{question}
+
+\rubrique{Activité 3 — Autre hauteur, bille A lâchée du haut du plan}
+\begin{enumerate}
+\item Fixe le plan à une hauteur différente et mesure la nouvelle hauteur $h_2$.
+\item Lâche la bille A du haut du plan (point 2) et mesure la portée. Fais-le 5 fois.
+\end{enumerate}
+\begin{center}\small\renewcommand{\arraystretch}{1.45}
+\begin{tabular}{|c|c|c|c|c|c|c|}\hline
+\rowcolor{papier}$\Delta d_x$ (m) & Essai 1 & Essai 2 & Essai 3 & Essai 4 & Essai 5 & Moyenne\\\hline
+Point 2, $h_2=$ \blanc{1.4cm}{$0{,}80$ m} & \cel{0,548} & \cel{0,553} & \cel{0,547} & \cel{0,551} & \cel{0,551} & \cel{0,550}\\\hline
+\end{tabular}\end{center}
+
+\begin{question}Calcule le temps de chute et la vitesse horizontale de la bille. Compare avec l'activité 2.
+\rep{60pt}{$\Delta t=\sqrt{\dfrac{2(0{,}80)}{9{,}80}}\approx0{,}404$ s \qquad $v_x=\dfrac{0{,}550}{0{,}404}\approx1{,}36$ m/s\par
+C'est la même vitesse horizontale qu'à l'activité 2 (point 2 : $1{,}35$ m/s) : $v_x$ dépend seulement du point de départ sur le plan. La portée est plus courte parce que la chute dure moins longtemps.}
+\end{question}
+
+\rubrique{Conclusion}
+\rep{45pt}{Le mouvement horizontal (vitesse constante) et le mouvement vertical (accélération de $9{,}80$ m/s$^2$) sont indépendants : la hauteur fixe la durée de la chute, la vitesse de sortie fixe la vitesse horizontale, et la portée vaut $\Delta d_x=v_x\,\Delta t$.}
+
+\rubrique{Grille d'évaluation}
+\begin{grille}
+Page titre, protocole et brouillon du tableau & /2\\\hline
+But & /1\\\hline
+Activité 1 : tableau et calcul du temps de chute & /5\\\hline
+Activités 2 et 3 : tableaux, calculs du temps et de la vitesse horizontale & /5\\\hline
+Comparaison des vitesses horizontales avec la théorie, conclusion & /7\\\hline
+\textbf{Total} & \textbf{/20}\\\hline
+\end{grille}
+
+\ifenseignant
+\begin{noteprof}
+Grille reprise de M. Dicaire. Les données en rouge sont des valeurs types cohérentes ($h_1=1{,}00$ m, $h_2=0{,}80$ m). Rappeler de lâcher la bille sans la pousser, toujours exactement au même point du plan (faire une marque au crayon).
+\end{noteprof}
+\fi
+\end{document}

@@ -12,7 +12,7 @@
 \RequirePackage[math-style=ISO,bold-style=ISO]{unicode-math}
 \RequirePackage{polyglossia}
 \setdefaultlanguage{french}
-\RequirePackage{xcolor}
+\RequirePackage[table]{xcolor}
 \RequirePackage{graphicx}
 \RequirePackage{fancyhdr}
 \RequirePackage{lastpage}
@@ -83,8 +83,9 @@
 \fancyhf{}
 \renewcommand{\headrulewidth}{0pt}
 \fancyhead[C]{\bande}
-\newcommand{\credit}[1]{\def\@credit{#1}}\credit{}
-\fancyfoot[C]{\fontsize{10}{12}\selectfont\color{encre!70}mmebernatchez.ca \enspace·\enspace \@cours \enspace·\enspace \@lecon\ \@titrelecon \enspace·\enspace page \thepage\ de \pageref*{LastPage}\ifx\@credit\@empty\else\\[1pt]{\fontsize{8.5}{10}\selectfont Séquence inspirée de \@credit}\fi}
+\newcommand{\credit}[1]{\def\@credit{#1}}\credit{}\def\@creditpre{Séquence inspirée de}
+\newcommand{\creditlabo}[1]{\def\@credit{#1}\def\@creditpre{Laboratoire adapté de}}
+\fancyfoot[C]{\fontsize{10}{12}\selectfont\color{encre!70}mmebernatchez.ca \enspace·\enspace \@cours \enspace·\enspace \@lecon\ \@titrelecon \enspace·\enspace page \thepage\ de \pageref*{LastPage}\ifx\@credit\@empty\else\\[1pt]{\fontsize{8.5}{10}\selectfont \@creditpre\ \@credit}\fi}
 \fancypagestyle{plain}{}
 
 \setlength{\parindent}{0pt}
@@ -165,4 +166,19 @@
 \newcommand{\vv}[1]{\vec{#1}}               % vecteur
 \newcommand{\dir}[1]{\;[\mathrm{#1}]}        % direction : \dir{N\,30^\circ\,E}
 \newcommand{\sci}[2]{#1\times10^{#2}}        % notation scientifique
+
+% ---------- Laboratoires ----------
+\newcommand{\rubrique}[1]{\par\Needspace{5\baselineskip}\vspace{8pt}{\fontsize{14}{17}\selectfont\titrefont\color{sarcelle}#1}\par\nobreak\vspace{1pt}\nobreak\global\apresPartietrue}
+\newcommand{\cel}[1]{\ifenseignant\textcolor{reponse}{#1}\fi}
+\newtcolorbox{securite}{enhanced,colback=white,colframe=reponse!80!black,boxrule=0.8pt,arc=2pt,
+  left=8pt,right=8pt,top=12pt,bottom=6pt,before={\avantboite{10pt}},after={\par\vspace{6pt}},
+  overlay unbroken and first={\node[anchor=west,fill=white,text=reponse!80!black,font=\sffamily\bfseries\small,inner sep=3pt]
+     at ([xshift=10pt]frame.north west) {Sécurité};}}
+\newtcolorbox{noteprof}{enhanced,breakable,colback=papier,colframe=reponse,boxrule=0.8pt,arc=2pt,
+  left=8pt,right=8pt,top=12pt,bottom=6pt,before={\avantboite{10pt}},after={\par\vspace{6pt}},
+  overlay unbroken and first={\node[anchor=west,fill=papier,text=reponse,font=\sffamily\bfseries\small,inner sep=3pt]
+     at ([xshift=10pt]frame.north west) {Notes pour l'enseignante};}}
+% Grille d'évaluation : \begin{grille} Critère & /4 \\ ... \end{grille}
+\newenvironment{grille}{\par\vspace{4pt}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|p{0.72\linewidth}|>{\centering\arraybackslash}p{0.16\linewidth}|}\hline
+  \rowcolor{papier}\textbf{Critère} & \textbf{Points}\\\hline}{\end{tabular}\par}
 \endinput

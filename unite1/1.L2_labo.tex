@@ -1,0 +1,82 @@
+\documentclass{mmebernatchez}
+\lecon{1.L2}\titrelecon{Mesure de l'accélération gravitationnelle}\typedoc{Laboratoire}\creditlabo{François Dicaire}
+\begin{document}
+
+\rubrique{But}
+Mesurer l'accélération de deux balles de masses différentes en chute libre et la comparer à la valeur théorique $g=9{,}80$ m/s$^2$.
+
+\rubrique{Hypothèse}
+La balle la plus lourde tombera-t-elle avec une plus grande accélération ? Justifie.
+\rep{30pt}{Non : en négligeant la résistance de l'air, tous les objets tombent avec la même accélération, $9{,}80$ m/s$^2$ [bas], peu importe leur masse.}
+
+\rubrique{Matériel}
+Capteur de mouvement et interface (GLX ou logiciel), deux balles de même taille mais de masses différentes, deux tables (ou un support à au moins $1{,}75$ m du sol), règle.
+
+\begin{securite}
+Stabilise bien le montage avant de commencer. Ne monte pas sur les tables : un ou une partenaire tient le capteur, l'autre lâche la balle.
+\end{securite}
+
+\rubrique{Marche à suivre}
+\begin{enumerate}
+\item Fixe le capteur de mouvement à environ $2$ m du sol, orienté vers le bas, en position « longue distance ».
+\item Règle la fréquence d'acquisition à $40$ mesures par seconde et affiche le graphique position-temps.
+\item Place la balle la plus légère à $20$ cm sous le capteur (zone morte du capteur).
+\item Démarre l'acquisition, attends $2$ s, puis lâche la balle sans la lancer. Arrête l'acquisition dès que la balle touche le sol.
+\item Affiche le graphique vitesse-temps. Choisis la portion droite où la vitesse augmente et fais une régression linéaire. Note la pente.
+\item Note les coordonnées (temps, vitesse) de 5 ou 6 points situés sur cette portion droite.
+\item Recommence les étapes 3 à 6 avec la balle la plus lourde.
+\end{enumerate}
+
+\rubrique{Observations}
+\begin{center}\small\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{|c|c||c|c|}\hline
+\rowcolor{papier}\multicolumn{2}{|c||}{Balle légère} & \multicolumn{2}{c|}{Balle lourde}\\\hline
+\rowcolor{papier}$t$ (s) & $v$ (m/s) & $t$ (s) & $v$ (m/s)\\\hline
+\cel{0,100} & \cel{0,97} & \cel{0,100} & \cel{1,00}\\\hline
+\cel{0,150} & \cel{1,45} & \cel{0,150} & \cel{1,49}\\\hline
+\cel{0,200} & \cel{1,93} & \cel{0,200} & \cel{1,98}\\\hline
+\cel{0,250} & \cel{2,40} & \cel{0,250} & \cel{2,47}\\\hline
+\cel{0,300} & \cel{2,88} & \cel{0,300} & \cel{2,96}\\\hline
+\cel{0,350} & \cel{3,36} & \cel{0,350} & \cel{3,45}\\\hline
+\multicolumn{2}{|l||}{Pente (régression) : \cel{9,55 m/s$^2$}} & \multicolumn{2}{l|}{Pente (régression) : \cel{9,80 m/s$^2$}}\\\hline
+\end{tabular}\end{center}
+
+\rubrique{Analyse}
+\begin{question}Trace, sur le même système d'axes, le graphique vitesse-temps des deux balles. Trace la droite la mieux ajustée pour chacune (ne la force pas à passer par l'origine).
+\grillegraphe{width=0.66\linewidth,height=5.4cm,xmin=0,xmax=0.4,ymin=0,ymax=3.8,xtick={0,0.05,...,0.4},ytick={0,0.5,...,3.5},
+  xlabel={$t$ (s)},ylabel={$v$ (m/s)},xticklabel style={/pgf/number format/fixed,/pgf/number format/precision=2}}{%
+  \addplot[reponse,thick,domain=0.05:0.38]{9.55*x+0.017};\addplot[reponse,thick,dashed,domain=0.05:0.38]{9.80*x+0.02};
+  \pointrep{(0.1,0.97)}\pointrep{(0.15,1.45)}\pointrep{(0.2,1.93)}\pointrep{(0.25,2.40)}\pointrep{(0.3,2.88)}\pointrep{(0.35,3.36)}
+  \pointrep{(0.1,1.00)}\pointrep{(0.15,1.49)}\pointrep{(0.2,1.98)}\pointrep{(0.25,2.47)}\pointrep{(0.3,2.96)}\pointrep{(0.35,3.45)}}
+\end{question}
+
+\begin{question}Calcule la pente de chaque droite. Que représente-t-elle ?
+\rep{50pt}{La pente d'un graphique vitesse-temps est l'accélération.\par
+Légère : $a=\dfrac{3{,}36-0{,}97}{0{,}350-0{,}100}\approx9{,}56$ m/s$^2$ (régression : $9{,}55$)\par Lourde : $a=\dfrac{3{,}45-1{,}00}{0{,}350-0{,}100}=9{,}80$ m/s$^2$}
+\end{question}
+
+\begin{question}Calcule le pourcentage d'erreur de chaque accélération par rapport à $9{,}80$ m/s$^2$.
+\rep{40pt}{Légère : $\dfrac{9{,}55-9{,}80}{9{,}80}\times100\,\%\approx-2{,}6\,\%$ \qquad Lourde : $0{,}0\,\%$}
+\end{question}
+
+\begin{question}Compare tes résultats à la théorie. Comment expliques-tu la différence entre les deux balles ?
+\rep{60pt}{Les deux accélérations sont très proches de $9{,}80$ m/s$^2$ : la masse n'influence presque pas l'accélération de chute. La balle légère accélère un peu moins parce que la résistance de l'air (à peu près la même pour deux balles de même taille) est une plus grande fraction de son poids.}
+\end{question}
+
+\rubrique{Grille d'évaluation}
+\begin{grille}
+Page titre, protocole, hypothèse & /2\\\hline
+Tableau des données (unités, deux balles) & /4\\\hline
+Graphique vitesse-temps et droites ajustées & /4\\\hline
+Calcul des accélérations (pentes) & /4\\\hline
+\% d'erreur et comparaison avec la théorie & /4\\\hline
+Sources d'erreur et conclusion & /2\\\hline
+\textbf{Total} & \textbf{/20}\\\hline
+\end{grille}
+
+\ifenseignant
+\begin{noteprof}
+Le protocole original de M. Dicaire est écrit pour l'ordinateur PASCO GLX (2009) ; les étapes ont été rendues générales pour fonctionner aussi avec un capteur relié à un ordinateur (PASCO Capstone, Logger Pro, etc.). Les données en rouge sont des valeurs types. Sans capteur : on peut filmer la chute devant une règle et analyser la vidéo image par image (ex. Tracker, gratuit).
+\end{noteprof}
+\fi
+\end{document}

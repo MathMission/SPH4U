@@ -1,0 +1,82 @@
+\documentclass{mmebernatchez}
+\lecon{4.L1}\titrelecon{Interférence à double fente : l'expérience de Young}\typedoc{Laboratoire}\creditlabo{François Dicaire}
+\begin{document}
+
+\rubrique{But}
+Mesurer la longueur d'onde de la lumière d'un laser hélium-néon à l'aide d'une double fente.
+
+\begin{securite}
+La lumière laser peut causer des dommages temporaires à la rétine. \textbf{Ne regarde jamais} le faisceau ni sa réflexion sur une surface brillante (montre, bague, règle en métal). Garde le faisceau sous le niveau des yeux.
+\end{securite}
+
+\rubrique{Matériel}
+Laser hélium-néon, plaque à double fente (fentes nº 1 : $d=2{,}00\times10^{-4}$ m), écran blanc, ruban à mesurer, règle.
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\draw[fill=encre!15] (0,-0.3) rectangle (1.2,0.3); \node[font=\small] at (0.6,-0.6) {laser};
+\draw[reponse!80!black,thick] (1.2,0)--(3,0);
+\draw[line width=2pt,encre] (3,-0.8)--(3,-0.12) (3,-0.04)--(3,0.04) (3,0.12)--(3,0.8); \node[font=\small] at (3,-1.1) {double fente};
+\draw[line width=2pt,encre!60] (9,-1)--(9,1); \node[font=\small] at (9,-1.3) {écran};
+\foreach \y in {-0.8,-0.6,...,0.8} \fill[reponse!70] (9.15,\y) circle (0.05);
+\draw[<->,sarcelle] (3,1.15)--(9,1.15) node[midway,above,font=\small] {$L$};
+\draw[<->,sarcelle] (9.45,-0.2)--(9.45,0) node[midway,right,font=\small] {$\Delta x$};
+\end{tikzpicture}
+\end{center}
+
+\rubrique{Marche à suivre}
+\begin{enumerate}
+\item Place l'écran à $L=3{,}0$ m de la double fente et dirige le laser sur la double fente nº 1.
+\item Sur l'écran, mesure la distance qui couvre le plus de franges brillantes possible, en partant du milieu d'une bande sombre jusqu'au milieu d'une autre. Compte le nombre $n$ de franges brillantes comprises dans cette distance.
+\item Calcule la distance entre deux franges voisines : $\Delta x=\dfrac{\text{distance mesurée}}{n}$.
+\item Recommence pour $L=4{,}0$ m et $L=5{,}0$ m.
+\end{enumerate}
+
+\rubrique{Observations}
+\begin{center}\small\renewcommand{\arraystretch}{1.55}
+\begin{tabular}{|c|c|c|c|c|}\hline
+\rowcolor{papier}$L$ (m) & Distance mesurée (cm) & Nombre de franges $n$ & $\Delta x$ (m) & $\lambda$ (m)\\\hline
+$3{,}0$ & \cel{7,7} & \cel{8} & \cel{$9{,}6\times10^{-3}$} & \cel{$6{,}42\times10^{-7}$}\\\hline
+$4{,}0$ & \cel{10,0} & \cel{8} & \cel{$1{,}25\times10^{-2}$} & \cel{$6{,}25\times10^{-7}$}\\\hline
+$5{,}0$ & \cel{12,9} & \cel{8} & \cel{$1{,}61\times10^{-2}$} & \cel{$6{,}45\times10^{-7}$}\\\hline
+\end{tabular}\end{center}
+
+\rubrique{Analyse}
+\begin{question}Écris l'équation qui relie $\lambda$, $d$, $\Delta x$ et $L$, puis montre le calcul de $\lambda$ pour $L=3{,}0$ m.
+\rep{50pt}{$\dfrac{\Delta x}{L}=\dfrac{\lambda}{d}$ \ donc \ $\lambda=\dfrac{d\,\Delta x}{L}=\dfrac{(2{,}00\times10^{-4})(9{,}625\times10^{-3})}{3{,}0}\approx6{,}42\times10^{-7}$ m}
+\end{question}
+
+\begin{question}Calcule la moyenne des trois longueurs d'onde.
+\rep{30pt}{$\lambda_{moy}=\dfrac{6{,}42+6{,}25+6{,}45}{3}\times10^{-7}\approx6{,}37\times10^{-7}$ m}
+\end{question}
+
+\begin{question}La longueur d'onde admise du laser hélium-néon est $6{,}328\times10^{-7}$ m. Calcule ton pourcentage d'erreur.\par
+\quad \% d'erreur $=\dfrac{\text{valeur mesurée}-\text{valeur admise}}{\text{valeur admise}}\times100\,\%$
+\rep{40pt}{$\dfrac{6{,}37-6{,}328}{6{,}328}\times100\,\%\approx+0{,}7\,\%$}
+\end{question}
+
+\begin{question}Pourquoi mesure-t-on la distance qui couvre plusieurs franges au lieu d'une seule ? Pourquoi éloigne-t-on l'écran ?
+\rep{55pt}{Une seule frange mesure environ $1$ cm : l'incertitude de lecture ($\pm1$ mm) donnerait une erreur d'environ $10\,\%$. Sur 8 franges, cette erreur est divisée par 8.\par
+Plus $L$ est grand, plus $\Delta x$ est grand ($\Delta x=\lambda L/d$), donc plus facile à mesurer précisément.}
+\end{question}
+
+\begin{question}Comment le motif changerait-il avec un laser vert ($\lambda\approx532$ nm) ? avec des fentes plus rapprochées ?
+\rep{45pt}{Laser vert : $\lambda$ plus petite, donc franges plus rapprochées. Fentes plus rapprochées : $d$ plus petit, donc franges plus espacées.}
+\end{question}
+
+\rubrique{Grille d'évaluation}
+\begin{grille}
+Page titre, protocole, schéma du montage & /2\\\hline
+Tableau des observations (unités, notation scientifique) & /4\\\hline
+Équation et calculs de $\lambda$ & /6\\\hline
+Moyenne et \% d'erreur & /4\\\hline
+Questions d'analyse et conclusion & /4\\\hline
+\textbf{Total} & \textbf{/20}\\\hline
+\end{grille}
+
+\ifenseignant
+\begin{noteprof}
+Les données en rouge sont des valeurs types. Le dossier de M. Dicaire contient des photos du montage (\emph{dispositif labo fentes Young}) qu'on peut projeter au début de la période. Si la salle est trop petite pour $5$ m, utiliser $2{,}0$, $2{,}5$ et $3{,}0$ m.
+\end{noteprof}
+\fi
+\end{document}
