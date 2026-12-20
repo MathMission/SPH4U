@@ -1,0 +1,38 @@
+\documentclass{mmebernatchez}
+\lecon{1.8}\titrelecon{Frottement}\typedoc{Notes de cours}\credit{M. Dicaire}
+\begin{document}
+
+\partie{A}{La force de frottement}
+
+\begin{aretenir}
+Le frottement s'oppose toujours au mouvement (ou à la tendance au mouvement). Il est proportionnel à la \textbf{force normale} :\par
+\qquad $F_f=\mu F_N$ \qquad ($\mu$ : coefficient de frottement, sans unité)\par
+\textbf{Statique} $\mu_s$ : force maximale à vaincre pour \textbf{démarrer} le mouvement ($F_{f,s}\le\mu_sF_N$).\par
+\textbf{Cinétique} $\mu_c$ : pendant le glissement. En général $\mu_c<\mu_s$.\par
+Attention : $F_N=mg$ seulement si la surface est horizontale et qu'aucune autre force verticale n'agit.
+\end{aretenir}
+
+\begin{exemple}[Pousser une caisse]
+On pousse une caisse de $20$ kg avec une force horizontale de $100$ N. Le coefficient de frottement cinétique est $0{,}30$. Quelle est l'accélération ?
+\rep{55pt}{$F_N=20(9{,}80)=196$ N ; \ $F_f=0{,}30(196)=58{,}8$ N\par
+$a=\dfrac{100-58{,}8}{20}\approx2{,}1$ m/s$^2$}
+\end{exemple}
+
+\begin{exemple}[Coefficient statique]
+Il faut une force horizontale de $60$ N pour faire démarrer une caisse de $15$ kg. Détermine $\mu_s$.
+\rep{40pt}{$\mu_s=\dfrac{60}{15(9{,}80)}\approx0{,}41$}
+\end{exemple}
+
+\begin{exemple}[Tirer à un angle]
+On tire un traîneau de $25$ kg avec une corde qui fait $30°$ au-dessus de l'horizontale. La tension est de $80$ N et $\mu_c=0{,}15$. Détermine l'accélération.
+\rep{90pt}{Vertical : $F_N+80\sin30°=25(9{,}80)$ \ $\Rightarrow$ \ $F_N=205$ N (moins que $mg$ !)\par
+$F_f=0{,}15(205)\approx30{,}8$ N\par
+Horizontal : $a=\dfrac{80\cos30°-30{,}8}{25}\approx1{,}5$ m/s$^2$}
+\end{exemple}
+
+\begin{exemple}[Glisser jusqu'à l'arrêt]
+Une rondelle de hockey glisse à $12$ m/s et s'arrête après $40$ m. Quel est le coefficient de frottement cinétique ?
+\rep{55pt}{$a=\dfrac{0-12^2}{2(40)}=-1{,}8$ m/s$^2$ \qquad Seul le frottement agit : $\mu_c mg=m|a|$, donc $\mu_c=\dfrac{1{,}8}{9{,}80}\approx0{,}18$}
+\end{exemple}
+
+\end{document}

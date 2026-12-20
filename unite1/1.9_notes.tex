@@ -1,0 +1,55 @@
+\documentclass{mmebernatchez}
+\lecon{1.9}\titrelecon{Équilibre et plans inclinés}\typedoc{Notes de cours}\credit{M. Dicaire}
+\begin{document}
+
+\partie{A}{Équilibre}
+
+\begin{aretenir}
+Un objet est en \textbf{équilibre} quand $\sum\vec F=\vec 0$ (au repos ou à vitesse constante) :\par
+\qquad $\sum F_x=0$ \qquad et \qquad $\sum F_y=0$
+\end{aretenir}
+
+\begin{exemple}[Enseigne symétrique]
+Une enseigne de $50$ N est suspendue par deux cordes qui font chacune $30°$ avec l'horizontale. Quelle est la tension dans chaque corde ?
+\rep{50pt}{Par symétrie, $T_1=T_2=T$. \ Vertical : $2T\sin30°=50$ \ $\Rightarrow$ \ $T=50$ N}
+\end{exemple}
+
+\begin{exemple}[Lampe non symétrique]
+Une lampe de $100$ N est suspendue par deux cordes qui font $40°$ et $60°$ avec l'horizontale. Détermine les tensions.
+\rep{95pt}{Horizontal : $T_1\cos40°=T_2\cos60°$ \qquad Vertical : $T_1\sin40°+T_2\sin60°=100$\par
+De la 1\textsuperscript{re} : $T_2=1{,}532\,T_1$. Dans la 2\textsuperscript{e} : $0{,}643T_1+1{,}327T_1=100$\par
+$T_1\approx50{,}8$ N \ (corde à $40°$) \qquad $T_2\approx77{,}8$ N \ (corde à $60°$)}
+\end{exemple}
+
+\partie{B}{Plans inclinés}
+
+\begin{aretenir}
+On choisit l'axe des $x$ \textbf{parallèle} au plan. Sur un plan incliné d'angle $\theta$ :\par
+\qquad composante du poids parallèle au plan : $mg\sin\theta$ \qquad perpendiculaire : $mg\cos\theta$\par
+\qquad force normale : $F_N=mg\cos\theta$ (s'il n'y a pas d'autre force perpendiculaire)
+\begin{center}\begin{tikzpicture}[scale=1.25]
+\draw[fill=encre!8] (0,0)--(4,0)--(4,2.3)--cycle; \draw (0.8,0) arc (0:30:0.8); \node at (1.1,0.22){\small$\theta$};
+\begin{scope}[shift={(2.4,1.385)},rotate=30]
+\draw[fill=papier] (-0.4,0) rectangle (0.4,0.6);
+\draw[-{Stealth},line width=1pt] (0,0.3)--++(-120:1.4) node[below]{\small$mg$};
+\draw[-{Stealth},line width=1pt,bleu] (0,0.3)--++(90:1.2) node[above]{\small$F_N$};
+\end{scope}\end{tikzpicture}\end{center}
+\end{aretenir}
+
+\begin{exemple}[Sans frottement]
+Un bloc de $10$ kg glisse sur un plan incliné de $30°$ sans frottement. Détermine son accélération et la force normale.
+\rep{45pt}{$a=g\sin30°=4{,}9$ m/s$^2$ (vers le bas du plan) \qquad $F_N=10(9{,}80)\cos30°\approx85$ N}
+\end{exemple}
+
+\begin{exemple}[Avec frottement]
+Même bloc, mais $\mu_c=0{,}20$. Quelle est son accélération ?
+\rep{50pt}{$a=\dfrac{mg\sin\theta-\mu_c mg\cos\theta}{m}=9{,}80(\sin30°-0{,}20\cos30°)\approx3{,}2$ m/s$^2$}
+\end{exemple}
+
+\begin{exemple}[Angle critique]
+On incline lentement une planche. Une boîte commence à glisser quand l'angle atteint $\theta$. Montre que $\mu_s=\tan\theta$, puis calcule $\theta$ si $\mu_s=0{,}40$.
+\rep{55pt}{Juste avant le glissement : $mg\sin\theta=\mu_s mg\cos\theta$ \ $\Rightarrow$ \ $\mu_s=\tan\theta$\par
+$\theta=\tan^{-1}0{,}40\approx22°$}
+\end{exemple}
+
+\end{document}

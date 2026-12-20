@@ -1,0 +1,33 @@
+\documentclass{mmebernatchez}
+\lecon{2.3}\titrelecon{Collisions en deux dimensions}\typedoc{Notes de cours}\credit{M. Dicaire}
+\begin{document}
+
+\partie{A}{Conservation par composantes}
+
+\begin{aretenir}
+La quantité de mouvement est un vecteur : elle est conservée \textbf{séparément} selon $x$ et selon $y$.\par
+\qquad $\sum p_x\text{ avant}=\sum p_x\text{ après}$ \qquad $\sum p_y\text{ avant}=\sum p_y\text{ après}$\par
+Méthode : décomposer chaque $\vec p$ ; additionner ; recomposer la réponse (grandeur et direction).
+\end{aretenir}
+
+\begin{exemple}[Collision à une intersection]
+Une voiture de $1500$ kg roule à $20$ m/s [O] et percute un camion de $3000$ kg qui roule à $15$ m/s [N]. Ils restent accrochés. Détermine leur vitesse juste après le choc.
+\rep{100pt}{$p_x=1500(20)=3{,}0\times10^4$ kg$\cdot$m/s [O] \qquad $p_y=3000(15)=4{,}5\times10^4$ kg$\cdot$m/s [N]\par
+$p=\sqrt{(3{,}0\times10^4)^2+(4{,}5\times10^4)^2}\approx5{,}41\times10^4$ kg$\cdot$m/s ; \ $\theta=\tan^{-1}\frac{4{,}5}{3{,}0}\approx56°$\par
+$v'=\dfrac{5{,}41\times10^4}{4500}\approx12$ m/s [O $56°$ N]}
+\end{exemple}
+
+\begin{exemple}[Collision décentrée]
+Une rondelle de $0{,}17$ kg glisse à $10$ m/s [E] et frappe une rondelle identique immobile. Après le choc, la première va à $6{,}0$ m/s [E $30°$ N]. Détermine la vitesse de la seconde.
+\rep{105pt}{Comme les masses sont égales, on peut travailler avec les vitesses.\par
+$x$ : $10=6{,}0\cos30°+v_x$ \ $\Rightarrow$ \ $v_x=4{,}80$ m/s \qquad $y$ : $0=6{,}0\sin30°+v_y$ \ $\Rightarrow$ \ $v_y=-3{,}0$ m/s\par
+$v=\sqrt{4{,}80^2+3{,}0^2}\approx5{,}7$ m/s ; \ $\theta=\tan^{-1}\frac{3{,}0}{4{,}80}\approx32°$ : \ $5{,}7$ m/s [E $32°$ S]}
+\end{exemple}
+
+\begin{exemple}[Explosion]
+Un objet de $2{,}0$ kg immobile explose en trois morceaux. Un morceau de $0{,}50$ kg part à $20$ m/s [E] et un autre de $0{,}50$ kg à $20$ m/s [N]. Détermine la vitesse du troisième morceau.
+\rep{70pt}{Avant : $\vec p=\vec 0$. Le troisième ($1{,}0$ kg) doit avoir $p_x=-10$ et $p_y=-10$ kg$\cdot$m/s.\par
+$p=\sqrt{10^2+10^2}\approx14{,}1$ kg$\cdot$m/s \ $\Rightarrow$ \ $v\approx14$ m/s [O $45°$ S]}
+\end{exemple}
+
+\end{document}

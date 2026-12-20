@@ -1,0 +1,40 @@
+\documentclass{mmebernatchez}
+\lecon{1.7}\titrelecon{Cordes, poulies et systèmes d'objets}\typedoc{Notes de cours}\credit{M. Dicaire}
+\begin{document}
+
+\partie{A}{Hypothèses}
+
+\begin{aretenir}
+Les cordes ont une masse négligeable et ne font que \textbf{tirer}. La \textbf{tension} $T$ est la même partout dans une corde.\par
+Une poulie sans frottement change la \textbf{direction} de la corde sans changer la tension.\par
+Les objets reliés ont la \textbf{même grandeur d'accélération}.\par
+Stratégie : un DCL et une équation $\sum F=ma$ \textbf{pour chaque objet}, puis on résout le système. Raccourci pour $a$ : traiter le système entier, $a=\dfrac{\sum F_{\text{ext}}}{m_{\text{totale}}}$.
+\end{aretenir}
+
+\begin{exemple}[Masse sur une table et masse suspendue]
+Un bloc de $2{,}0$ kg sur une table sans frottement est relié, par une corde passant sur une poulie, à une masse de $5{,}0$ kg suspendue.\par
+a) Quelle est l'accélération ? \quad b) Quelle est la tension ?
+\begin{center}\begin{tikzpicture}
+\fill[encre!12] (0,0) rectangle (5,-0.3); \draw (0,0)--(5,0);
+\draw[fill=papier] (1,0) rectangle (2.6,1.0) node[midway]{\small $2{,}0$ kg};
+\draw[fill=white] (5,0.5) circle (0.45); \draw (2.6,0.5)--(5,0.5) (5.45,0.5)--(5.45,-1.4);
+\draw[fill=papier] (4.65,-1.4) rectangle (6.25,-2.4) node[midway]{\small $5{,}0$ kg};
+\end{tikzpicture}\end{center}
+\rep{90pt}{Bloc sur la table : $T=2{,}0a$ \qquad Masse suspendue (bas positif) : $5{,}0(9{,}80)-T=5{,}0a$\par
+En additionnant : $49=7{,}0a$ \ $\Rightarrow$ \ a) $a=7{,}0$ m/s$^2$\par
+b) $T=2{,}0(7{,}0)=14$ N}
+\end{exemple}
+
+\begin{exemple}[Machine d'Atwood]
+Deux masses de $1{,}50$ kg et de $3{,}00$ kg pendent de part et d'autre d'une poulie sans frottement.\par
+a) Quelle est l'accélération ? \quad b) Quelle est la tension ?
+\rep{85pt}{a) Système : $a=\dfrac{(3{,}00-1{,}50)(9{,}80)}{4{,}50}\approx3{,}27$ m/s$^2$ (la masse de $3{,}00$ kg descend)\par
+b) Masse de $1{,}50$ kg (haut positif) : $T-1{,}50(9{,}80)=1{,}50(3{,}27)$ \ $\Rightarrow$ \ $T\approx19{,}6$ N}
+\end{exemple}
+
+\begin{exemple}[Deux blocs qui se poussent]
+On pousse avec $24$ N un bloc de $4{,}0$ kg qui pousse à son tour un bloc de $2{,}0$ kg, sur une surface sans frottement. Quelle force le premier bloc exerce-t-il sur le second ?
+\rep{45pt}{$a=\frac{24}{6{,}0}=4{,}0$ m/s$^2$ \qquad Sur le bloc de $2{,}0$ kg : $F=2{,}0(4{,}0)=8{,}0$ N}
+\end{exemple}
+
+\end{document}

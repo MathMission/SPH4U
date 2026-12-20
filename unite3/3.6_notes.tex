@@ -1,0 +1,38 @@
+\documentclass{mmebernatchez}
+\lecon{3.6}\titrelecon{L'expérience de Millikan}\typedoc{Notes de cours}\credit{M. Dicaire}
+\begin{document}
+
+\partie{A}{Le principe}
+
+\begin{aretenir}
+En 1909, Robert Millikan pulvérise de minuscules gouttes d'huile chargées entre deux plaques horizontales. Il ajuste la différence de potentiel pour qu'une goutte reste \textbf{immobile} :\par
+\qquad force électrique (vers le haut) $=$ poids \qquad $qE=mg$ \qquad avec \ $E=\dfrac{\Delta V}{d}$\par
+\qquad donc \qquad $q=\dfrac{mgd}{\Delta V}$\par
+\textbf{Conclusion} : toutes les charges mesurées sont des \textbf{multiples entiers} de $e=1{,}60\times10^{-19}$ C. La charge est \textbf{quantifiée}.
+\end{aretenir}
+
+\begin{center}\begin{tikzpicture}[scale=0.9]
+\draw[line width=2pt] (0,2)--(5,2) node[right]{\small $+$}; \draw[line width=2pt] (0,0)--(5,0) node[right]{\small $-$};
+\fill[soleil] (2.5,1) circle (0.12);
+\draw[-{Stealth},line width=1pt,bleu] (2.5,1.12)--(2.5,1.8) node[right]{\small $qE$};
+\draw[-{Stealth},line width=1pt] (2.5,0.88)--(2.5,0.2) node[right]{\small $mg$};
+\draw[{Stealth}-{Stealth}] (-0.3,0)--(-0.3,2) node[midway,left]{\small $d$};
+\end{tikzpicture}\end{center}
+
+\begin{exemple}[Goutte immobile]
+Une goutte de $3{,}3\times10^{-15}$ kg reste immobile entre deux plaques séparées de $1{,}0$ cm quand la différence de potentiel est de $2000$ V. Quelle est sa charge ? Combien d'électrons en excès porte-t-elle ?
+\rep{55pt}{$q=\dfrac{3{,}3\times10^{-15}(9{,}80)(0{,}010)}{2000}\approx1{,}6\times10^{-19}$ C \qquad $n=\dfrac{q}{e}=1$ électron}
+\end{exemple}
+
+\begin{exemple}[Trouver $e$]
+Un élève mesure les charges suivantes (en $10^{-19}$ C) : $6{,}4$ ; $9{,}6$ ; $3{,}2$ ; $4{,}8$ ; $8{,}0$. Quelle est la plus grande valeur possible de la charge élémentaire selon ces données ?
+\rep{45pt}{Toutes les valeurs sont des multiples de $1{,}6\times10^{-19}$ C ($4$, $6$, $2$, $3$, $5$ fois). La charge élémentaire vaut $1{,}6\times10^{-19}$ C.}
+\end{exemple}
+
+\begin{exemple}[Trouver la tension]
+Une goutte de $1{,}2\times10^{-14}$ kg porte $3$ électrons en excès. Quelle différence de potentiel faut-il entre des plaques séparées de $2{,}0$ cm pour la maintenir immobile ? Quelle plaque doit être positive ?
+\rep{50pt}{$q=3(1{,}60\times10^{-19})=4{,}8\times10^{-19}$ C \qquad $\Delta V=\dfrac{mgd}{q}=\dfrac{1{,}2\times10^{-14}(9{,}80)(0{,}020)}{4{,}8\times10^{-19}}\approx4{,}9\times10^3$ V\par
+La goutte est négative : la plaque du \textbf{haut} doit être positive.}
+\end{exemple}
+
+\end{document}

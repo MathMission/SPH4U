@@ -1,0 +1,51 @@
+\documentclass{mmebernatchez}
+\lecon{1.5}\titrelecon{Projectiles}\typedoc{Notes de cours}\credit{M. Dicaire}
+\begin{document}
+
+\partie{A}{Deux mouvements indépendants}
+
+\begin{aretenir}
+Un \textbf{projectile} se déplace sous la seule influence de la pesanteur (on néglige la résistance de l'air).\par
+\textbf{Horizontalement} : MRU, \ $v_x$ constante, \ $\Delta d_x=v_x\,\Delta t$\par
+\textbf{Verticalement} : MRUA, \ $a=9{,}80$ m/s$^2$ [bas]\par
+Le \textbf{temps} $\Delta t$ est le même pour les deux mouvements : c'est le lien entre eux. La trajectoire est une parabole.\par
+Lancement à un angle $\theta$ : \ $v_x=v_1\cos\theta$, \ $v_{1y}=v_1\sin\theta$
+\end{aretenir}
+
+\begin{exemple}[Lancement horizontal]
+On lance une pierre horizontalement à $10{,}0$ m/s du haut d'une falaise de $122{,}5$ m.\par
+a) Combien de temps met-elle à atteindre le sol ? \quad b) Quelle est sa portée horizontale ?
+\rep{65pt}{a) Vertical, $v_{1y}=0$ : $122{,}5=\frac12(9{,}80)(\Delta t)^2$ : $\Delta t=5{,}00$ s\par
+b) Horizontal : $\Delta d_x=10{,}0\times5{,}00=50{,}0$ m}
+\end{exemple}
+
+\begin{exemple}[Trouver la hauteur]
+On lance une pierre horizontalement à $20{,}0$ m/s du toit d'un immeuble. Elle touche le sol à $80{,}0$ m de la façade. Quelle est la hauteur de l'immeuble ?
+\rep{55pt}{Horizontal : $\Delta t=\frac{80{,}0}{20{,}0}=4{,}00$ s \qquad Vertical : $\Delta d_y=\frac12(9{,}80)(4{,}00)^2=78{,}4$ m}
+\end{exemple}
+
+\begin{exemple}[Vitesse initiale verticale]
+Un hélicoptère monte à $14{,}7$ m/s. À $196$ m du sol, on lance une balle horizontalement à $8{,}50$ m/s (par rapport à l'hélicoptère).\par
+a) Quand touche-t-elle le sol ? \quad b) À quelle distance ? \quad c) Quelle est sa vitesse à l'impact ?
+\rep{120pt}{Bas positif : $v_{1y}=-14{,}7$ m/s, $a=9{,}80$ m/s$^2$, $\Delta d_y=196$ m\par
+a) $196=-14{,}7\Delta t+4{,}90(\Delta t)^2$ : $\Delta t=8{,}00$ s (on rejette la racine négative)\par
+b) $\Delta d_x=8{,}50\times8{,}00=68{,}0$ m\par
+c) $v_{2y}=-14{,}7+9{,}80(8{,}00)=63{,}7$ m/s [bas] ; \ $v=\sqrt{8{,}50^2+63{,}7^2}\approx64{,}3$ m/s, à $82{,}4°$ sous l'horizontale}
+\end{exemple}
+
+\partie{B}{Lancement à un angle}
+
+\begin{exemple}[Canon sur une falaise]
+Un boulet est tiré à $200$ m/s, à $30{,}0°$ au-dessus de l'horizontale, du bord d'une falaise de $125$ m.\par
+a) À quelle distance atterrit-il ? \quad b) Quelle est sa vitesse à l'impact ?
+\rep{125pt}{$v_x=200\cos30°=173$ m/s \qquad $v_{1y}=200\sin30°=100$ m/s [haut]\par
+Haut positif : $-125=100\Delta t-4{,}90(\Delta t)^2$ : \ $\Delta t\approx21{,}6$ s\par
+a) $\Delta d_x=173\times21{,}6\approx3{,}74\times10^3$ m\par
+b) $v_{2y}=100-9{,}80(21{,}6)\approx-112$ m/s ; \ $v=\sqrt{173^2+112^2}\approx206$ m/s, à $32{,}8°$ sous l'horizontale}
+\end{exemple}
+
+\begin{aretenir}[Sur un terrain plat]
+Hauteur maximale : $v_{2y}=0$ \qquad Temps de vol : $\Delta t=\dfrac{2v_1\sin\theta}{9{,}80}$ \qquad Portée : $R=\dfrac{v_1^2\sin2\theta}{9{,}80}$ (maximale à $45°$)
+\end{aretenir}
+
+\end{document}

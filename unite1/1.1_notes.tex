@@ -1,0 +1,64 @@
+\documentclass{mmebernatchez}
+\lecon{1.1}\titrelecon{Mesures, incertitudes et proportionnalité}\typedoc{Notes de cours}\credit{M. Dicaire}
+\begin{document}
+
+\partie{A}{Chiffres significatifs et notation scientifique}
+
+\begin{aretenir}
+Une mesure contient tous les chiffres certains et \textbf{un} chiffre estimé : ce sont ses \textbf{chiffres significatifs} (c.s.).\par
+\textbf{Multiplication, division :} le résultat garde le plus petit \textbf{nombre} de c.s. des données.\par
+\textbf{Addition, soustraction :} le résultat garde le plus petit nombre de \textbf{décimales}.\par
+Notation scientifique : $a\times10^n$ avec $1\le a<10$.
+\end{aretenir}
+
+\begin{exemple}[Chiffres significatifs]
+Combien de chiffres significatifs ? \quad a) $0{,}00420$ m \quad b) $3{,}050\times10^4$ kg \quad c) $1200$ s\par
+Calcule avec le bon nombre de c.s. : \quad d) $12{,}6\un{m}\times2{,}1\un{m}$ \quad e) $12{,}6\un{m}+2{,}14\un{m}$
+\rep{60pt}{a) 3 \quad b) 4 \quad c) 2 (ambigu ; on écrit $1{,}20\times10^3$ s si on en veut 3)\par
+d) $26{,}46\to26\un{m^2}$ (2 c.s.) \quad e) $14{,}74\to14{,}7\un{m}$ (1 décimale)}
+\end{exemple}
+
+\partie{B}{Incertitudes}
+
+\begin{aretenir}
+\textbf{Incertitude absolue} : $\Delta x$, dans les unités de la mesure ($x\pm\Delta x$).\par
+\textbf{Incertitude relative} : $\dfrac{\Delta x}{x}$, souvent en pourcentage.\par
+Addition ou soustraction : on \textbf{additionne les incertitudes absolues}.\par
+Multiplication ou division : on \textbf{additionne les incertitudes relatives}.
+\end{aretenir}
+
+\begin{exemple}[Aire d'un rectangle]
+Un rectangle mesure $(2{,}50\pm0{,}05)$ m sur $(1{,}20\pm0{,}05)$ m. Détermine son aire avec son incertitude.
+\rep{75pt}{Incertitudes relatives : $\frac{0{,}05}{2{,}50}=2{,}0\,\%$ et $\frac{0{,}05}{1{,}20}\approx4{,}2\,\%$ ; total $\approx6{,}2\,\%$\par
+$A=2{,}50\times1{,}20=3{,}00\un{m^2}$ ; \ $\Delta A=0{,}062\times3{,}00\approx0{,}19\un{m^2}$\par
+$A=(3{,}0\pm0{,}2)\un{m^2}$}
+\end{exemple}
+
+\partie{C}{Relations de proportionnalité}
+
+\begin{aretenir}
+\begin{tabular}{@{}lll@{}}
+\textbf{Directe} & $y\propto x$ & si $x$ double, $y$ double ; graphique : droite par l'origine\\
+\textbf{Inverse} & $y\propto\frac1x$ & si $x$ double, $y$ est divisé par $2$\\
+\textbf{Carré} & $y\propto x^2$ & si $x$ double, $y$ est multiplié par $4$\\
+\textbf{Inverse du carré} & $y\propto\frac1{x^2}$ & si $x$ double, $y$ est divisé par $4$\\
+\end{tabular}\par\vspace{3pt}
+Pour trouver l'équation : on trace $y$ en fonction de $x^n$ jusqu'à obtenir une \textbf{droite}. Alors $y=kx^n$, et $k$ est la \textbf{pente}.
+\end{aretenir}
+
+\begin{exemple}[Trouver l'équation]
+\begin{tabular}{l|ccccc}
+$x$ & $1{,}0$ & $2{,}0$ & $3{,}0$ & $4{,}0$ & $5{,}0$\\\hline
+$y$ & $48$ & $12$ & $5{,}3$ & $3{,}0$ & $1{,}9$\\
+\end{tabular}\par
+a) Quand $x$ double (de $1$ à $2$), que fait $y$ ? Quel type de relation ?\quad b) Écris l'équation.
+\rep{70pt}{a) $y$ est divisé par $4$ : $y\propto\dfrac{1}{x^2}$ (inverse du carré).\par
+b) Le graphique de $y$ en fonction de $\frac1{x^2}$ est une droite de pente $k=48$ : \ $y=\dfrac{48}{x^2}$}
+\end{exemple}
+
+\begin{exemple}[Prédire]
+La force entre deux aimants est inversement proportionnelle au carré de la distance. Si la distance triple, que devient la force ?
+\rep{35pt}{Elle est divisée par $3^2=9$.}
+\end{exemple}
+
+\end{document}

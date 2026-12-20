@@ -1,0 +1,38 @@
+\documentclass{mmebernatchez}
+\lecon{4.5}\titrelecon{L'expérience de Young (double fente)}\typedoc{Notes de cours}\credit{M. Dicaire}
+\begin{document}
+
+\partie{A}{Le dispositif}
+
+\begin{aretenir}
+Une lumière monochromatique passe par deux fentes très fines distantes de $d$. Sur un écran à une distance $L$, on observe des \textbf{franges} brillantes et sombres régulièrement espacées.\par
+\textbf{Franges brillantes} (maxima) : \qquad $d\sin\theta_m=m\lambda$ \qquad $m=0,1,2,\dots$\par
+\textbf{Franges sombres} (minima) : \qquad $d\sin\theta_n=\left(n-\tfrac12\right)\lambda$\par
+Pour de petits angles : distance entre deux franges voisines \qquad $\Delta x=\dfrac{\lambda L}{d}$
+\end{aretenir}
+
+\begin{center}\begin{tikzpicture}[scale=0.85]
+\draw[line width=2pt] (0,-1.5)--(0,-0.35) (0,-0.15)--(0,0.15) (0,0.35)--(0,1.5);
+\draw[line width=2pt] (6,-1.6)--(6,1.6);
+\draw[dashed] (0,0)--(6,0); \draw (0,0.25)--(6,1.1); \draw (0,-0.25)--(6,1.1);
+\draw[{Stealth}-{Stealth}] (0,-1.9)--(6,-1.9) node[midway,below]{\small $L$};
+\draw[{Stealth}-{Stealth}] (6.3,0)--(6.3,1.1) node[midway,right]{\small $x$};
+\node[left] at (-0.1,0){\small $d$};
+\end{tikzpicture}\end{center}
+
+\begin{exemple}[Mesurer $\lambda$]
+Des fentes distantes de $0{,}15$ mm sont à $1{,}2$ m d'un écran. Les franges brillantes sont espacées de $4{,}2$ mm. Quelle est la longueur d'onde ?
+\rep{40pt}{$\lambda=\dfrac{\Delta x\,d}{L}=\dfrac{(4{,}2\times10^{-3})(0{,}15\times10^{-3})}{1{,}2}\approx5{,}3\times10^{-7}$ m $=530$ nm (vert)}
+\end{exemple}
+
+\begin{exemple}[Espacement des franges]
+De la lumière de sodium ($589$ nm) traverse deux fentes distantes de $0{,}20$ mm. L'écran est à $1{,}5$ m. Quel est l'espacement des franges ?
+\rep{35pt}{$\Delta x=\dfrac{589\times10^{-9}(1{,}5)}{0{,}20\times10^{-3}}\approx4{,}4\times10^{-3}$ m $=4{,}4$ mm}
+\end{exemple}
+
+\begin{exemple}[Angle]
+Des fentes sont distantes de $0{,}050$ mm et éclairées par une lumière de $650$ nm. À quel angle se trouve la frange brillante d'ordre $2$ ?
+\rep{35pt}{$\sin\theta_2=\dfrac{2(650\times10^{-9})}{0{,}050\times10^{-3}}=0{,}026$ : \ $\theta_2\approx1{,}5°$}
+\end{exemple}
+
+\end{document}

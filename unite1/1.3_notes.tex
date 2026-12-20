@@ -1,0 +1,52 @@
+\documentclass{mmebernatchez}
+\lecon{1.3}\titrelecon{Vecteurs et mouvement en deux dimensions}\typedoc{Notes de cours}\credit{M. Dicaire}
+\begin{document}
+
+\partie{A}{Addition et soustraction de vecteurs}
+
+\begin{aretenir}
+\textbf{Addition} : on place les vecteurs \textbf{bout à bout} ; la somme va de l'origine du premier à la pointe du dernier.\par
+\textbf{Soustraction} : $\vec a-\vec b=\vec a+(-\vec b)$, où $-\vec b$ a la même grandeur que $\vec b$ et le sens opposé.\par
+\textbf{Scalaire} : $k\vec v$ est parallèle à $\vec v$, de grandeur $|k|\,|\vec v|$.\par
+Notation des directions : [E $30°$ N] signifie « $30°$ vers le nord à partir de l'est ».
+\end{aretenir}
+
+\partie{B}{Composantes d'un vecteur}
+
+\begin{aretenir}
+Si $\vec v$ fait un angle $\theta$ avec l'axe des $x$ : \qquad $v_x=v\cos\theta$ \qquad $v_y=v\sin\theta$\par
+Réciproquement : \qquad $v=\sqrt{v_x^2+v_y^2}$ \qquad $\tan\theta=\dfrac{v_y}{v_x}$\par
+Pour additionner plusieurs vecteurs : on additionne toutes les composantes en $x$, puis toutes en $y$.
+\end{aretenir}
+
+\begin{exemple}[Décomposer]
+Le déplacement d'un avion est de $100$ km [E $30°$ N]. Détermine ses composantes est et nord.
+\rep{40pt}{$d_x=100\cos30°=86{,}6$ km [E] \qquad $d_y=100\sin30°=50{,}0$ km [N]}
+\end{exemple}
+
+\begin{exemple}[Recomposer]
+Les composantes de la vitesse d'une voiture sont $24$ m/s [E] et $30$ m/s [N]. Détermine sa vitesse.
+\rep{45pt}{$v=\sqrt{24^2+30^2}\approx38$ m/s ; \ $\tan\theta=\frac{30}{24}$, $\theta\approx51°$ : \ $38$ m/s [E $51°$ N]}
+\end{exemple}
+
+\begin{exemple}[Plusieurs déplacements]
+Une randonneuse marche $3{,}0$ km [N], puis $5{,}0$ km [E $40°$ S]. Détermine son déplacement total.
+\rep{85pt}{$x$ : $0+5{,}0\cos40°=3{,}83$ km \qquad $y$ : $3{,}0-5{,}0\sin40°=3{,}0-3{,}21=-0{,}21$ km\par
+$d=\sqrt{3{,}83^2+0{,}21^2}\approx3{,}8$ km ; \ $\tan\theta=\frac{0{,}21}{3{,}83}$, $\theta\approx3{,}1°$ : \ $3{,}8$ km [E $3°$ S]}
+\end{exemple}
+
+\partie{C}{Variation de vitesse et accélération moyenne en 2D}
+
+\begin{aretenir}
+$\Delta\vec v=\vec v_2-\vec v_1=\vec v_2+(-\vec v_1)$ \qquad $\vec a_{\text{moy}}=\dfrac{\Delta\vec v}{\Delta t}$\par
+L'accélération existe dès que la vitesse change de \textbf{grandeur} ou de \textbf{direction}.
+\end{aretenir}
+
+\begin{exemple}[Virage]
+Une voiture passe de $30$ m/s [N] à $30$ m/s [E] en $5{,}0$ s. Détermine son accélération moyenne.
+\rep{85pt}{$\Delta\vec v=\vec v_2+(-\vec v_1)=30$ m/s [E] $+\ 30$ m/s [S]\par
+$|\Delta\vec v|=\sqrt{30^2+30^2}\approx42{,}4$ m/s, direction [S $45°$ E]\par
+$\vec a_{\text{moy}}=\dfrac{42{,}4}{5{,}0}\approx8{,}5$ m/s$^2$ [S $45°$ E]}
+\end{exemple}
+
+\end{document}

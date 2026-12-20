@@ -1,0 +1,54 @@
+\documentclass{mmebernatchez}
+\lecon{1.2}\titrelecon{Mouvement rectiligne}\typedoc{Notes de cours}\credit{M. Dicaire}
+\begin{document}
+
+\partie{A}{Mouvement rectiligne uniforme (MRU)}
+
+\begin{aretenir}
+Dans un MRU, la vitesse est \textbf{constante} : \qquad $\vec v=\dfrac{\Delta\vec d}{\Delta t}$\par
+La vitesse et le déplacement sont des grandeurs \textbf{vectorielles} (grandeur et direction). Unité SI : m/s.\par
+Méthode de résolution : \textbf{Données} — \textbf{Équation} — \textbf{Solution} — \textbf{Réponse} (avec unités et direction).
+\end{aretenir}
+
+\begin{exemple}[MRU]
+Un électron voyage à une vitesse constante de $1{,}30\times10^5$ m/s [avant]. Combien de temps met-il pour parcourir $1{,}00$ m ?
+\rep{55pt}{Données : $v=1{,}30\times10^5$ m/s, $\Delta d=1{,}00$ m \qquad $\Delta t=\dfrac{\Delta d}{v}=\dfrac{1{,}00}{1{,}30\times10^5}=7{,}69\times10^{-6}$ s}
+\end{exemple}
+
+\partie{B}{Mouvement rectiligne uniformément accéléré (MRUA)}
+
+\begin{aretenir}
+L'\textbf{accélération} est le taux de variation de la vitesse : $\vec a=\dfrac{\vec v_2-\vec v_1}{\Delta t}$ (m/s$^2$).\par
+Les cinq équations du MRUA (chacune omet une variable) :\par\vspace{2pt}
+\begin{tabular}{@{}ll@{}}
+$v_2=v_1+a\Delta t$ & (sans $\Delta d$)\\
+$\Delta d=\frac{v_1+v_2}{2}\,\Delta t$ & (sans $a$)\\
+$\Delta d=v_1\Delta t+\frac12a(\Delta t)^2$ & (sans $v_2$)\\
+$\Delta d=v_2\Delta t-\frac12a(\Delta t)^2$ & (sans $v_1$)\\
+$v_2^2=v_1^2+2a\Delta d$ & (sans $\Delta t$)\\
+\end{tabular}\par\vspace{2pt}
+Chute libre : $a_g=9{,}80$ m/s$^2$ [bas]. On choisit un \textbf{sens positif} et on s'y tient.
+\end{aretenir}
+
+\begin{exemple}[Partir du repos]
+Un ballon descend une colline avec une accélération constante de $2{,}0$ m/s$^2$. Il part du repos.\par
+a) Quelle est sa vitesse après $4{,}0$ s ? \quad b) Quelle distance a-t-il parcourue ?
+\rep{55pt}{a) $v_2=0+2{,}0(4{,}0)=8{,}0$ m/s [bas de la colline]\par
+b) $\Delta d=0+\frac12(2{,}0)(4{,}0)^2=16$ m [bas de la colline]}
+\end{exemple}
+
+\begin{exemple}[Sans le temps]
+Un électron est accéléré du repos jusqu'à $2{,}0\times10^7$ m/s sur une distance de $0{,}10$ m.\par
+a) Quelle est son accélération ? \quad b) Combien de temps dure l'accélération ?
+\rep{65pt}{a) $v_2^2=v_1^2+2a\Delta d$ : \ $a=\dfrac{(2{,}0\times10^7)^2}{2(0{,}10)}=2{,}0\times10^{15}$ m/s$^2$ [avant]\par
+b) $\Delta t=\dfrac{v_2-v_1}{a}=\dfrac{2{,}0\times10^7}{2{,}0\times10^{15}}=1{,}0\times10^{-8}$ s}
+\end{exemple}
+
+\begin{exemple}[Chute libre avec vitesse initiale]
+Un ballon monte à $9{,}0$ m/s. À $80$ m du sol, on laisse tomber un sac. Combien de temps le sac met-il pour toucher le sol ?
+\rep{95pt}{Sens positif : vers le haut. \ $v_1=+9{,}0$ m/s (le sac garde la vitesse du ballon), $a=-9{,}80$ m/s$^2$, $\Delta d=-80$ m\par
+$-80=9{,}0\,\Delta t-4{,}90(\Delta t)^2$ \ $\Rightarrow$ \ $4{,}90(\Delta t)^2-9{,}0\,\Delta t-80=0$\par
+Formule quadratique : $\Delta t\approx5{,}1$ s (on rejette la solution négative).}
+\end{exemple}
+
+\end{document}
